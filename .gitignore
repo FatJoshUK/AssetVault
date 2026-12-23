@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Application data and generated previews
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+AssetVault/
+
+# Build and packaging output
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
